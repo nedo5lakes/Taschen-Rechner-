@@ -1,0 +1,5 @@
+services:
+  taschenrechner:
+    build: ./backend
+    ports:
+      - "5000:5000"

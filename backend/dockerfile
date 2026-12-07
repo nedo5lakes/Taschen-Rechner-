@@ -1,0 +1,12 @@
+FROM python
+
+WORKDIR /app
+
+RUN pip install --upgrade pip
+RUN pip install flask
+
+COPY main.py
+COPY Taschenrechner.py 
+COPY templates/ templates
+COPY static/ static/
+CMD ["python", "main.py"] 
